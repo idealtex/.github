@@ -1,4 +1,6 @@
-# Idealtex.com.ua
+<img width="600" height="204" alt="idealtex-horizontal (4)" src="https://github.com/user-attachments/assets/2203759e-7938-47db-9ec6-aeb3ff70b8c6" />
+
+# Idealtex
 
 Welcome to the official GitHub organization for **Idealtex.com.ua**.  
 This organization hosts public and private repositories that power our products, services, and internal tools.
