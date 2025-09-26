@@ -1,4 +1,4 @@
-<img width="600" height="204" alt="idealtex-horizontal (4)" src="https://github.com/user-attachments/assets/2203759e-7938-47db-9ec6-aeb3ff70b8c6" />
+<img alt="idealtex-horizontal (4)" src="https://github.com/user-attachments/assets/2203759e-7938-47db-9ec6-aeb3ff70b8c6" />
 
 # Idealtex
 
