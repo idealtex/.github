@@ -1,4 +1,5 @@
-<img width="100%" alt="idealtex-horizontal (4)" src="https://github.com/user-attachments/assets/2203759e-7938-47db-9ec6-aeb3ff70b8c6" />
+<img width="1942" height="809" alt="ChatGPT Image Jul 21, 2026, 08_59_52 AM" src="https://github.com/user-attachments/assets/74bec7c2-44e6-4cdf-a9e7-aa4e254ca4c0" />
+
 
 # Idealtex
 
